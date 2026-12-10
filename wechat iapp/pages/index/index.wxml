@@ -1,0 +1,69 @@
+<view class="container">
+
+  <!-- 状态栏 -->
+  <view class="status-bar">
+    <text class="status-dot {{connected ? 'online' : 'offline'}}"></text>
+    <text class="status-text">{{connected ? '已连接' : '未连接'}}</text>
+    <text class="status-spacer"></text>
+    <text class="status-text small {{stale ? 'warn' : ''}}">
+      数据 {{lastUpdate}}{{stale ? ' · 延迟' : ''}}
+    </text>
+  </view>
+
+  <!-- 环境数据 -->
+  <view class="data-grid">
+    <view class="data-card">
+      <text class="label">空气温度</text>
+      <text class="value">{{temp}}<text class="unit">°C</text></text>
+    </view>
+    <view class="data-card">
+      <text class="label">空气湿度</text>
+      <text class="value">{{humid}}<text class="unit">%</text></text>
+    </view>
+    <view class="data-card">
+      <text class="label">土壤湿度</text>
+      <text class="value">{{soil}}<text class="unit">%</text></text>
+    </view>
+    <view class="data-card">
+      <text class="label">光照强度</text>
+      <text class="value">{{light}}<text class="unit">lux</text></text>
+    </view>
+  </view>
+
+  <!-- 植物状态 -->
+  <view class="plant-state">
+    <text class="plant-label">植物状态</text>
+    <text class="plant-value {{plantClass}}">{{plantText}}</text>
+  </view>
+
+  <!-- 设备状态概览 -->
+  <view class="device-row">
+    <view class="device-item">
+      <text class="device-name">补光灯</text>
+      <text class="device-state {{ledOn ? 'on' : 'off'}}">{{ledOn ? '开' : '关'}}</text>
+    </view>
+    <view class="device-item">
+      <text class="device-name">水泵</text>
+      <text class="device-state {{pumpOn ? 'on' : 'off'}}">{{pumpOn ? '开' : '关'}}</text>
+    </view>
+  </view>
+
+  <!-- 补光灯控制 -->
+  <view class="control-section">
+    <text class="control-title">补光灯</text>
+    <view class="btn-row">
+      <button class="btn btn-on {{ledOn ? 'active' : ''}}" bindtap="onLedOn">开</button>
+      <button class="btn btn-off {{ledOn ? '' : 'active'}}" bindtap="onLedOff">关</button>
+    </view>
+  </view>
+
+  <!-- 水泵控制 -->
+  <view class="control-section">
+    <text class="control-title">水泵</text>
+    <view class="btn-row">
+      <button class="btn btn-on {{pumpOn ? 'active' : ''}}" bindtap="onPumpOn">开</button>
+      <button class="btn btn-off {{pumpOn ? '' : 'active'}}" bindtap="onPumpOff">关</button>
+    </view>
+  </view>
+
+</view>

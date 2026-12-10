@@ -1,0 +1,27 @@
+cd "C:\Users\86181\Desktop\elinu项目\smart_plant_ws"
+
+@'
+# ROS2 编译产物
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 模型与数据（太大，不提交）
+*.pth
+*.onnx
+*.rknn
+dataset/
+videos/
+models/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+'@ | Out-File -FilePath .gitignore -Encoding utf8

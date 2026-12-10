@@ -1,0 +1,7 @@
+builtin_interfaces/Time stamp
+float32 temperature
+float32 humidity
+float32 soil_moisture
+float32 soil_adc_raw
+float32 light_level
+string plant_state
