@@ -157,3 +157,8 @@ RK3588 Ubuntu 22.04 ROS2 Humble C/C++ Python OpenCV PyTorch RKNN NPU PyQt5 MQTT 
  分类模型数据量偏小，精度有待提升
  YOLO 对固定机位特写召回率低，已用 HSV ROI 替代
  图床上传受额度限制，画面查看功能待优化
+
+
+<img width="400" height="700" alt="d7068d4dfef4d60d0adda01e19d154f4(1)" src="https://github.com/user-attachments/assets/77bd6b6e-48a6-47bd-8725-77e895c74237" />
+<img width="1702" height="1276" alt="7dc46db112d5abe30a19cbff5bc5a48a" src="https://github.com/user-attachments/assets/acb14e58-1cbe-45cb-b233-306c3645251e" />
+
