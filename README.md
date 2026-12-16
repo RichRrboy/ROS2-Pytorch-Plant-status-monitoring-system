@@ -33,7 +33,7 @@
 | 水泵 | 继电器（gpiochip3 line 18） | 灌溉 |
 
 # 系统架构
-
+```text
 ┌───────────── 应用层 ─────────────┐ 
  │ PyQt5 界面 微信小程序(MQTT+HTTP)│ 
  └───────────────┬───────────────┘ 
@@ -53,9 +53,10 @@
   ┌───────────── 硬件层 ──────────────┐ 
     │ RK3588 / DHT11 / FC28 / GY-30 │ 
   └──────────────────────────────────┘
-
+```
 
 # 目录结构
+```text
 smart_plant_ws/
 ├── src/
 │   ├── smart_plant_msgs/          ← 自定义消息包
@@ -102,6 +103,7 @@ smart_plant_ws/
 └── log/
 
 （wechat iapp）是微信小程序的代码！！！
+```
 
 
 # 快速开始：
@@ -114,7 +116,7 @@ smart_plant_ws/
 - 运行时：rknpu、librknnrt 2.1.0
 
 # 编译
-
+```text
 cd /home/elf/smart_plant_ws
 source /opt/ros/humble/setup.bash
 colcon build --packages-select smart_plant_nodes
@@ -131,7 +133,7 @@ export XAUTHORITY=/home/elf/.Xauthority
 source /opt/ros/humble/setup.bash
 source /home/elf/smart_plant_ws/install/setup.bash
 QT_QPA_PLATFORM=xcb ros2 run smart_plant_qt plant_qt
-
+```
 
 # AI 模型链路
 数据采集(边转边录) → 抽帧去重 → MobileNetV2 迁移学习(PyTorch)
@@ -149,11 +151,11 @@ QT_QPA_PLATFORM=xcb ros2 run smart_plant_qt plant_qt
 下行：小程序 WebSocket 发命令，mqtt_bridge 转 ROS2 消息
 数据：小程序 HTTP 轮询获取
 
-? 技术栈
+技术栈
 RK3588 Ubuntu 22.04 ROS2 Humble C/C++ Python OpenCV PyTorch RKNN NPU PyQt5 MQTT libgpiod I2C IIO V4L2 微信小程序
 
 
-?? 已知问题与规划
+已知问题与规划
  分类模型数据量偏小，精度有待提升
  YOLO 对固定机位特写召回率低，已用 HSV ROI 替代
  图床上传受额度限制，画面查看功能待优化
